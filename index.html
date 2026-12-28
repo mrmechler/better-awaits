@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Thinking about making a move in Austin? Better awaits. Connect with Michael Mechler, Broker Associate at Compass, to discuss buying, selling or leasing.">
+<title>Better Awaits. | Michael Mechler · Austin Real Estate</title>
+<link rel="preload" href="better-awaits.webp" as="image">
+<link rel="preload" href="manrope-400.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="manrope-700.woff" as="font" type="font/woff" crossorigin>
+<style>
+@font-face{font-family:Manrope;src:url(manrope-400.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:Manrope;src:url(manrope-700.woff) format("woff");font-weight:700;font-display:swap}
+:root{font-family:Manrope,Helvetica,Arial,sans-serif;color:#f8f8f6;background:#101010;font-synthesis:none;--pad:clamp(24px,5vw,86px)}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;width:100%}
+body{min-width:280px}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:2px solid #c7ddff;outline-offset:5px}
+.scene{position:relative;min-height:100svh;isolation:isolate;display:grid;grid-template-rows:auto 1fr auto;padding:clamp(24px,4.3vh,54px) var(--pad) 0;overflow:hidden}
+.visual{position:absolute;inset:0;z-index:-2;overflow:hidden;background:#101010}
+.visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:58% center;animation:color-reveal 2.1s cubic-bezier(.21,.55,.2,1) both}
+@keyframes color-reveal{0%,12%{filter:grayscale(1);transform:scale(1.018)}100%{filter:grayscale(0);transform:scale(1)}}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,.24) 31%,rgba(0,0,0,0) 49%);z-index:-1}
+header{display:flex;align-items:center;justify-content:flex-end;position:relative;min-height:28px}
+.compass{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:clamp(112px,10vw,158px);filter:drop-shadow(0 1px 2px #000c) drop-shadow(0 2px 8px #0008)}
+.compass img,.dialog-logo{display:block;width:100%;height:auto}
+.copy{align-self:center;max-width:43vw;padding:4rem 0 3.3rem;animation:arrive .9s .18s ease-out both}
+@keyframes arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.eyebrow{font-size:clamp(.82rem,1.1vw,1rem);font-weight:400;color:#e0e0df;line-height:1.5;letter-spacing:-.02em;margin:0 0 1.7rem}
+h1{font-weight:700;font-size:clamp(44px,6vw,124px);line-height:1.03;letter-spacing:-.075em;white-space:nowrap;margin:0 0 1.55rem -.055em}
+.description{font-size:clamp(.95rem,1.3vw,1.18rem);line-height:1.65;letter-spacing:-.022em;max-width:23rem;color:#ececea;margin:0 0 2rem}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:.7rem;border:1px solid #f3f3f1;color:#111;background:#f3f3f1;text-align:center;min-height:56px;padding:.8rem 1.47rem;border-radius:3px;font-size:.94rem;font-weight:700;transition:background .2s,color .2s,transform .2s}
+.cta:hover{background:transparent;color:white;transform:translateY(-2px)}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:.85rem 1.5rem}
+.meet{font-size:.92rem;font-weight:700;padding:.65rem 0;text-decoration:underline;text-underline-offset:5px;text-decoration-color:#ffffff65;transition:text-decoration-color .2s}
+.meet:hover{text-decoration-color:#fff}
+footer{display:flex;align-items:center;justify-content:space-between;gap:1.25rem 2rem;background:#101010;border-top:1px solid #ffffff14;color:#e3e3e1;font-size:.875rem;font-weight:400;margin-inline:calc(0px - var(--pad));padding:18px var(--pad);line-height:1.55}
+footer .details{display:grid;gap:4px}
+footer a:hover{text-decoration:underline;text-underline-offset:4px}
+.disclosures{display:grid;justify-items:end;gap:3px}
+.disclosures a{font-size:max(16px,1rem);line-height:1.5;text-decoration:underline;text-underline-offset:3px;color:#f3f3f1}
+
+dialog{border:1px solid #ffffff25;background:#151515;color:#f8f8f6;padding:0;margin:auto;width:min(92vw,32rem);max-height:90svh;border-radius:4px;box-shadow:0 25px 100px #0009;color-scheme:dark}
+dialog::backdrop{background:#0009;backdrop-filter:blur(12px)}
+dialog[open]{animation:dialog-in .25s ease-out}
+@keyframes dialog-in{from{transform:translateY(8px);opacity:0}to{transform:translateY(0);opacity:1}}
+.dialog-inner{padding:clamp(26px,5vw,46px)}
+.close{position:absolute;right:17px;top:17px;width:42px;height:42px;background:transparent;border:1px solid #ffffff35;color:white;border-radius:50%;font-size:1.5rem;display:grid;place-items:center;line-height:1;transition:border-color .2s}
+.close:hover{border-color:white}
+.dialog-logo{width:124px;margin:0 0 1.65rem}
+dialog h2{font-size:clamp(2.05rem,5vw,3.4rem);line-height:1.05;letter-spacing:-.065em;margin:0 2rem 1.65rem 0;font-weight:700}
+.contact-actions{display:grid;gap:12px}
+.method{display:flex;align-items:center;justify-content:center;min-height:56px;border:1px solid #b7b7b480;border-radius:3px;padding:1rem;color:#f8f8f6;font-weight:700;font-size:1rem;transition:background .2s,color .2s,border-color .2s}
+.method.primary{background:#f3f3f1;color:#111;border-color:#f3f3f1}
+.method:hover{background:#2d2d2d;border-color:#fff;color:white}
+.method.primary:hover{background:#ddd;color:#111;border-color:#ddd}
+.meeting-toggle{width:100%;background:transparent;font-family:inherit}
+.meeting-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:0}
+.meeting-options[hidden]{display:none}
+.meeting-options .method{min-width:0;min-height:50px;font-size:.94rem}
+
+@media(min-width:761px) and (max-aspect-ratio: 13/10){
+.visual img{object-position:70% center}
+.shade{background:linear-gradient(90deg,#000b 0%,#0009 34%,#0000 73%)}
+.copy{max-width:46vw}
+}
+@media(max-width:760px){
+.scene{display:flex;flex-direction:column;padding:0;min-height:100svh;overflow:visible}
+header{order:0;padding:19px var(--pad);background:#101010}
+.compass{width:112px;filter:none}
+.visual{position:relative;order:1;inset:auto;z-index:0;aspect-ratio:16/10;min-height:160px;max-height:39svh;width:100%}
+.visual img{object-position:58% center;object-fit:cover}
+.shade{display:none}
+.copy{order:2;max-width:none;align-self:stretch;padding:clamp(24px,4vh,48px) var(--pad) 28px;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.eyebrow{margin:0 0 .75rem;font-size:.87rem}
+h1{font-size:clamp(32px,12vw,78px);line-height:1.01;letter-spacing:-.075em;margin:0 0 1rem -.05em}
+.description{font-size:.97rem;max-width:28rem;line-height:1.55;margin-bottom:1.5rem}
+.cta{min-height:52px}
+footer{order:3;margin-inline:0;padding:20px var(--pad) 26px;align-items:flex-start;flex-direction:column;gap:12px}
+.disclosures{justify-items:start;gap:8px}
+}
+@media(max-width:350px){.actions{gap:.3rem 1rem}footer .details{gap:4px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="scene">
+<header>
+<a class="compass" href="https://www.compass.com/agents/michael-mechler/" aria-label="Michael Mechler at Compass"><img src="https://assets.mechler.co/branding/compass-white.png" onerror="this.onerror=null;this.src='compass-white.png'" alt="Compass" width="315" height="63"></a>
+</header>
+<div class="visual"><img src="better-awaits.webp" alt="A monochrome interior opens onto a colorful view of Austin and its green hills." fetchpriority="high"></div>
+<div class="shade" aria-hidden="true"></div>
+<section class="copy" aria-labelledby="headline">
+<p class="eyebrow">Thinking about making a move in 2027?</p>
+<h1 id="headline">Better awaits.</h1>
+<p class="description">A shorter commute.<br>A home that fits your life.<br>A backyard for the dog.</p>
+<div class="actions"><button class="cta" type="button" id="connect" aria-haspopup="dialog">Message Mechler</button>
+<a class="meet" href="https://www.compass.com/agents/michael-mechler/">Meet Mechler</a></div>
+</section>
+<footer>
+<div class="details">
+<span>© <span id="copyright-year">2026</span> Michael Mechler, Broker Associate</span>
+<a href="tel:+15129372696">(512) 937-2696</a>
+</div>
+<nav class="disclosures" aria-label="Required brokerage notices">
+<a href="https://assets.mechler.co/compliance/information-about-brokerage-services.pdf">TREC Information About Brokerage Services</a>
+<a href="https://assets.mechler.co/compliance/consumer-protection-notice.pdf">TREC Consumer Protection Notice</a>
+</nav>
+</footer>
+</main>
+<dialog aria-labelledby="contact-title" id="contact">
+<div class="dialog-inner">
+<form method="dialog"><button class="close" aria-label="Close contact options">×</button></form>
+<img class="dialog-logo" src="https://assets.mechler.co/branding/compass-white.png" onerror="this.onerror=null;this.src='compass-white.png'" alt="Compass" width="315" height="63">
+<h2 id="contact-title">Let's talk about your next move.</h2>
+<div class="contact-actions">
+<a class="method primary" id="sms" href="sms:+15129372696">Send a text</a>
+<a class="method" href="tel:+15129372696">Give me a call</a>
+<a class="method" href="mailto:michael.mechler@compass.com?subject=BetterAwaits.com%20%E2%80%94%20My%20next%20move">Send an email</a>
+<button type="button" class="method meeting-toggle" id="meet-toggle" aria-expanded="false" aria-controls="meeting-options">Let's meet up</button>
+<div class="meeting-options" id="meeting-options" hidden>
+<a class="method" id="meet-topgolf" href="sms:+15129372696">Topgolf</a>
+<a class="method" id="meet-coffee" href="sms:+15129372696">Coffee</a>
+</div>
+</div>
+</div>
+</dialog>
+<script>
+document.querySelector('#copyright-year').textContent = new Intl.DateTimeFormat('en-US', {year:'numeric', timeZone:'America/Chicago'}).format(new Date());
+const connect = document.querySelector('#connect');
+const contact = document.querySelector('#contact');
+connect.addEventListener('click', () => contact.showModal());
+contact.addEventListener('close', () => connect.focus());
+contact.addEventListener('click', (event) => { if(event.target === contact)contact.close(); });
+const ios = /iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform === 'MacIntel' && navigator.maxTouchPoints>1);
+const smsLink = (message) => 'sms:+15129372696'+(ios ? '&' : '?')+'body='+encodeURIComponent(message);
+document.querySelector('#sms').href = smsLink('Hi Michael, I found you through BetterAwaits.com. Can we talk about my next move?');
+document.querySelector('#meet-topgolf').href = smsLink('Hey Mechler, let’s meet at Topgolf sometime to discuss my next move.');
+document.querySelector('#meet-coffee').href = smsLink('Hey Mechler, let’s grab a coffee sometime to discuss my next move.');
+const meetingToggle = document.querySelector('#meet-toggle');
+const meetingOptions = document.querySelector('#meeting-options');
+meetingToggle.addEventListener('click', () => {
+  const opening = meetingOptions.hidden;
+  meetingOptions.hidden = !opening;
+  meetingToggle.setAttribute('aria-expanded', String(opening));
+});
+</script>
+</body>
+</html>
